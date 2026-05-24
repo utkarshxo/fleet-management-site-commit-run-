@@ -1,0 +1,6 @@
+@HealthWise.FleetManager_HostAddress = http://localhost:5224
+
+GET {{HealthWise.FleetManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

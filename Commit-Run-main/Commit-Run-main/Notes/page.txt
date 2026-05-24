@@ -1,0 +1,43 @@
+Dashboard
+	notifications
+	bush fire
+	road closures
+
+Bookings
+	my bookings --> Links to vehicle
+	quick book panel (location purpose car-type times share? search) --> gives available
+	calendar
+
+My Trip
+	Log book
+	Fuel receipts
+	Fatigue management
+	Incident response
+
+Maintenance
+	Alerts for rego, servicing, insurance, roadside, first aid
+	
+
+AI assist
+	e.g. Send vehicle usage
+
+Vehicle views
+
+
+Management
+	Safety audit (monthly)
+	
+
+
+
+User management
+
+
+
+
+
+Questions:
+Are vehicles based in a single location.
+
+fatigue management
+emergency management

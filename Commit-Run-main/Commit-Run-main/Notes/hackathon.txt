@@ -1,0 +1,31 @@
+Rego insurance
+Fire risk
+Road closures
+Maintenance
+booking
+Dashboard
+log book, km/fuel usage
+Multiple regions
+Calendar
+Email notifications
+Offline/prog Web app
+priotiry assignment
+sharing vehicles
+
+
+ 
+--e-global-color-primary: #5A3F99; purple header
+    --e-global-color-secondary: #8C67AC;
+    --e-global-color-text: #595A5C;
+
+
+commit and run
+
+
+smart management
+analytics
+	usage
+	smart servicing based on mileage
+
+
+

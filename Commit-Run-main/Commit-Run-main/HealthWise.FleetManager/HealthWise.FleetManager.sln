@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthWise.FleetManager", "HealthWise.FleetManager\HealthWise.FleetManager.csproj", "{CDB07D23-DF6B-4552-BAD3-4D04A4FFD12A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CDB07D23-DF6B-4552-BAD3-4D04A4FFD12A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDB07D23-DF6B-4552-BAD3-4D04A4FFD12A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDB07D23-DF6B-4552-BAD3-4D04A4FFD12A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDB07D23-DF6B-4552-BAD3-4D04A4FFD12A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
